@@ -15,6 +15,8 @@ namespace KeyEventLogger
             this.KeyDown += Form1_KeyDown;
             btnBaslat.Click += btnBaslat_Click;
             btnDurdur.Click += btnDurdur_Click;
+            btnTemizle.Click += btnTemizle_Click;
+            
 
             // Uygulama açılınca gösterge doğru durumda başlasın (KAPALI, kırmızı)
             DurumuGuncelle();
@@ -79,7 +81,10 @@ namespace KeyEventLogger
             btnBaslat.Enabled = !kayitAcik;
             btnDurdur.Enabled = kayitAcik;
         }
-
+        private void btnTemizle_Click(object? sender, EventArgs e)
+        {
+            lstKayitlar.Items.Clear();
+        }
         private void txtYazi_TextChanged(object sender, EventArgs e)
         {
 
