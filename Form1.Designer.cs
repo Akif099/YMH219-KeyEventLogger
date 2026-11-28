@@ -81,6 +81,7 @@
             txtYazi.Name = "txtYazi";
             txtYazi.Size = new Size(307, 199);
             txtYazi.TabIndex = 4;
+            txtYazi.TextChanged += txtYazi_TextChanged;
             // 
             // lstKayitlar
             // 
